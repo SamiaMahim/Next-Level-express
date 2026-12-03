@@ -15,7 +15,7 @@ const createUserIntoDB = async(payLoad: IUser) =>{
 
     
     // console.log(result);
-    delete result.rows[0].password;
+    delete result.rows[0].password; // so that in response we don't get the password
     return result
 }
 
